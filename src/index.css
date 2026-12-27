@@ -1,0 +1,66 @@
+/* ============ 全局基础样式 ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 页面主体容器 */
+.site-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* 页脚 */
+.site-footer {
+  text-align: center;
+  padding: 24px 16px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+/* 文章卡片 hover 效果 */
+.post-card {
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.post-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* 文章正文排版 */
+.post-content {
+  line-height: 1.9;
+  font-size: 15px;
+  white-space: pre-wrap; /* 保留换行 */
+  word-break: break-word;
+}
+
+/* 首页头部横幅 */
+.hero {
+  padding: 40px 16px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  color: rgba(0, 0, 0, 0.45);
+}
